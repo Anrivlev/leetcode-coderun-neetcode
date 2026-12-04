@@ -1,4 +1,4 @@
-package arraysandhashing
+package main
 
 func getConcatenation(nums []int) []int {
 	n := len(nums)

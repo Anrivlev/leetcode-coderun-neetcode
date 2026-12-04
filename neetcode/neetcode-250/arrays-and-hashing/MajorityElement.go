@@ -1,4 +1,4 @@
-package arraysandhashing
+package main
 
 // Мое решение с картой частот
 // func majorityElement(nums []int) int {

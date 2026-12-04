@@ -1,4 +1,4 @@
-package arraysandhashing
+package main
 
 func removeElement(nums []int, val int) int {
 	count := 0
