@@ -7,19 +7,14 @@ func longestCommonPrefix(strs []string) string {
 	if len(strs) == 1 {
 		return strs[0]
 	}
-	var commonPrefix = []rune{}
-	strings := [][]rune{}
-	for _, str := range strs {
-		strings = append(strings, []rune(str))
-	}
-	for i := 0; i < len(strings[0]); i++ {
-		currChar := strings[0][i]
-		for j := 1; j < len(strings); j++ {
-			if i >= len(strings[j]) || currChar != strings[j][i] {
-				return string(commonPrefix)
+	first := strs[0]
+	for j := range first {
+		for i := 1; i < len(strs); i++ {
+			if j >= len(strs[i]) || first[j] != strs[i][j] {
+				return first[:j]
 			}
 		}
-		commonPrefix = append(commonPrefix, currChar)
 	}
-	return string(commonPrefix)
+
+	return first
 }
