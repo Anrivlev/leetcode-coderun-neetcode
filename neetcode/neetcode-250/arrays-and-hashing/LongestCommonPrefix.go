@@ -1,4 +1,4 @@
-package main
+package arraysandhashing
 
 func longestCommonPrefix(strs []string) string {
 	if len(strs) == 0 {
