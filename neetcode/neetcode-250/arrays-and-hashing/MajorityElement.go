@@ -1,3 +1,5 @@
+//go:build ignore
+
 package main
 
 // Мое решение с картой частот
