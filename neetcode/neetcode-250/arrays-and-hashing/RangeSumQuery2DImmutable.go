@@ -66,8 +66,8 @@ func (this *NumMatrix) SumRegion(row1 int, col1 int, row2 int, col2 int) int {
 
 func main() {
 	matrix := [][]int{
-		[]int{2, 2, 2},
-		[]int{2, 2, 2},
+		{2, 2, 2},
+		{2, 2, 2},
 	}
 	numMatrix := Constructor(matrix)
 	fmt.Println(numMatrix.SumRegion(0, 0, 1, 2))
