@@ -33,6 +33,7 @@ func splitArray(nums []int, k int) int {
 	return result
 }
 
+// нужен бинарный поиск для улучшения
 func getRangeCount(nums []int, maxSum int) int {
 	rangeCount := 1
 	currSum := 0
